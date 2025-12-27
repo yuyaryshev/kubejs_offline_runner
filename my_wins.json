@@ -1,0 +1,35 @@
+{
+  "x": 0,
+  "wins": {
+    "watch_cjs": {
+      "cmd": "cls && npm run precompile && npm run watch:cjs",
+      "no_run": false
+    },
+    "watch_types": {
+      "cmd": "cls && npm run precompile && npm run watch:types",
+      "no_run": false
+    },
+    "frontend": {
+      "cmd": "cls && npm run precompile && npm run dev:frontend",
+      "no_run": false
+    },
+    "backend": {
+      "cmd": "cls && npm run precompile && npm run dev:backend",
+      "no_run": false
+    },
+    "precompile": {
+      "cmd": "cls && npm run precompile",
+      "no_run": true
+    }
+  },
+  "disabled": {
+    "watch_test_cjs": {
+      "cmd": "cls && npm run watch:test:cjs",
+      "no_run": true
+    },
+    "node": {
+      "cmd": "cls && npm run precompile && node",
+      "no_run": true
+    }
+  }
+}
